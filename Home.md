@@ -1,6 +1,6 @@
 <div align="center">
 <img src="https://github.com/birchill/10ten-ja-reader/raw/main/images/10ten-ja-reader.svg" alt="10ten Japanese Reader" width="200" height="200" />
-<h1>Welcome to the 10ten wiki!</h1>
+<h1>10tenウィキへ ようこそ！</h1>
 </div>
 
 This wiki aims to be a comprehensive resource for understanding the conjugation or inflection patterns of the Japanese language, with the ultimate goal of integrating the information collected here directly into 10ten, making it as accessible as possible for everyone.
