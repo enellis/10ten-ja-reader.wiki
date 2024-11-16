@@ -1,1 +1,1 @@
-Welcome to the 10ten-ja-reader wiki!asdjifpaojspofij
+Welcome to the 10ten-ja-reader wiki!
