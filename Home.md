@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/birchill/10ten-ja-reader/raw/main/images/10ten-ja-reader.svg" alt="10ten Japanese Reader" width="150" height="150" />
+<img src="https://github.com/birchill/10ten-ja-reader/raw/main/images/10ten-ja-reader.svg" alt="10ten Japanese Reader" width="200" height="200" />
 <h1>Welcome to the 10ten wiki!</h1>
 </div>
 
