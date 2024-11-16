@@ -7,12 +7,12 @@ This wiki aims to be a comprehensive resource for understanding the conjugation 
 
 🚧 **Note:** This wiki is still in its early stages, and contributions are always appreciated!
 
-## 📚 How to contribute  
+## 📚 How to contribute
 
-This wiki is synced with the `wiki/` folder of the code repository. If you’d like to contribute:  
+This wiki is synced with the `wiki/` folder of the code repository. If you’d like to contribute:
 
 1. **Fork and clone** the [repository](https://github.com/birchill/10ten-ja-reader).
-2. **Make your edits** to the Markdown files in the `wiki/` folder.  
+2. **Make your edits** to the Markdown files in the `wiki/` folder.
 3. **Submit a pull request** with your updates, improvements, or additions.
 
-Contributions of any size, from fixing small typos to adding detailed explanations, are valuable and welcome.  
+Contributions of any size, from fixing small typos to adding detailed explanations, are valuable and welcome.
